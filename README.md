@@ -1,4 +1,4 @@
-# 🚀 Praktikum 2: Batch Data Ingestion & Processing with Spark (Enterprise Edition)
+# 🚀 Big Data Pipeline: Batch Processing, Analytics & Visualization
 
 Repositori ini berisi implementasi pipeline Big Data berbasis Apache Spark (PySpark) menggunakan pendekatan arsitektur enterprise. Proyek dijalankan pada lingkungan Linux (WSL Ubuntu) dan merupakan bagian dari Praktikum 2 Mata Kuliah Teknologi Big Data.
 
@@ -150,5 +150,6 @@ Pengembangan lanjutan yang dapat dilakukan:
 
 ## 👩‍💻 Author
 
-Praktikum 2 – Teknologi Big Data  
+Aisyah :D
+Praktikum 2 & 3 – Teknologi Big Data  
 Program Studi Teknologi Informasi
